@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Inicio
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -13,8 +13,27 @@
     </ion-toolbar>
   </ion-header>
 
-  <div id="container">
+  <!-- <div id="container">
+
+    <ion-button routerLink = "/info" >Info</ion-button> <ion-button disabled="true">Disable</ion-button>
+    <p></p>
+    <ion-button fill = "clear" shape = "round" size = "small" color = "tertiary" >
+      <ion-icon slot = "start" name = "add"> ADD </ion-icon>
+    </ion-button>
+    <br>
     <strong>Ready to create an app?</strong>
     <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  
+  
+  
+  </div> -->
+<ion-list>
+    @for (c of componentes; track $index){
+      <ion-item [routerLink]="c.ruta">
+        <ion-icon [name]="c.icono"></ion-icon>
+        {{c.nombre}}
+      </ion-item>}
+  </ion-list>
+   
+
 </ion-content>

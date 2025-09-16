@@ -1,0 +1,72 @@
+
+<app-header titulo="Card"></app-header>
+
+
+<ion-content [fullscreen]="true" class="ion-padding">
+<app-header-ios titulo="Card"></app-header-ios>
+
+  <ion-grid fixed="true">
+    <ion-row>
+      <ion-col size="12" size-md="6" offset-md="3">
+          <ion-card>
+    <img src="/assets/avatar-wolverine.png" alt="Wolverine" />
+    <ion-card-header>
+      <ion-card-subtitle>Personaje Marvel</ion-card-subtitle>
+      <ion-card-title>Wolverine</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      Wolverine es un mutante con habilidades regenerativas y garras retráctiles.
+    </ion-card-content>
+
+    <ion-button fill="clear" color="danger">
+      <ion-icon name="heart" slot="start"></ion-icon>
+      Like
+    </ion-button>
+  </ion-card>
+      </ion-col>
+    </ion-row>
+
+  </ion-grid>
+  
+  <ion-grid fixed="true">
+  <ion-row>
+    @for (item of [1,1,1,1,1,1,1,1,1,1]; track $index) {
+      <ion-col size="12" size-md="6" size-lg="4">
+        <ion-card>
+          <img src="/assets/avatar-deadpool.png" alt="Ironman" />
+          <ion-card-header>
+            <ion-card-subtitle>Personaje Marvel</ion-card-subtitle>
+            <ion-card-title>Ironman</ion-card-title>
+          </ion-card-header>
+
+          <ion-card-content>
+            Ironman es un genio
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    }
+  </ion-row>
+</ion-grid>
+
+  
+  <ion-card>
+    <img src="/assets/avatar-deadpool.png" alt="Deadpool" />
+    <ion-card-header>
+      <ion-card-subtitle>Personaje Marvel</ion-card-subtitle>
+      <ion-card-title>Deadpool</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      Deadpool es un antihéroe sarcástico con un sentido del humor único.
+    </ion-card-content>
+
+    <ion-button fill="clear" color="danger">
+      <ion-icon name="heart" slot="start"></ion-icon>
+      Like
+    </ion-button>
+  </ion-card>
+
+
+
+</ion-content>

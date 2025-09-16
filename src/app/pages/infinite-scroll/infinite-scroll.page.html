@@ -1,0 +1,37 @@
+<app-header titulo="Infinitive-scroll" ></app-header>
+
+<ion-content [fullscreen]="true">
+ <app-header-ios titulo="Infinitive-scroll"></app-header-ios>
+
+
+<ion-grid fixed="true">
+    <ion-row>
+      @for (item of items; track $index) {
+        <ion-col size="12" size-md="6" size-lg="4">
+          <ion-card>
+            <img src="/assets/avatar-deadpool.png" alt="Ironman" />
+            <ion-card-header>
+              <ion-card-subtitle>Personaje Marvel</ion-card-subtitle>
+              <ion-card-title>{{ item }}</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              {{ item }} es un héroe de Marvel
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      }
+    </ion-row>
+  </ion-grid>
+
+  <ion-infinite-scroll
+    threshold="100px"
+    (ionInfinite)="loadData($event)">
+    <ion-infinite-scroll-content
+      loadingSpinner="bubbles"
+      loadingText="Cargando más héroes...">
+    </ion-infinite-scroll-content>
+  </ion-infinite-scroll>
+
+
+  
+</ion-content>

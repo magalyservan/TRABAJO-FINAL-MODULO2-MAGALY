@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'mi-primera-app-ionic',
+  appId: 'com.fsllf.app',
+  appName: 'Componentes Ionic',
   webDir: 'www'
 };
 
